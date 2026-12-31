@@ -1,0 +1,10 @@
+,employee_id,name,department,salary,age
+0,1,Ali,IT,4500.0,25.0
+1,2,Sara,HR,3800.0,27.0
+2,3,Reza,IT,4628.57,29.0
+3,4,Mina,Finance,5200.0,31.0
+4,5,Amir,HR,3800.0,26.5
+5,6,Neda,Finance,6100.0,28.0
+6,7,Omid,IT,4500.0,26.0
+7,7,Omid,IT,4500.0,26.0
+8,8,Parisa,HR,4628.57,24.0
