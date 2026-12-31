@@ -1,0 +1,10 @@
+,Unnamed: 0,employee_id,name,department,salary,age,salary_after_bonus,salary_level
+0,0,1,Ali,IT,4500.0,25.0,4950.0,Medium
+1,1,2,Sara,HR,3800.0,27.0,4180.0,Low
+2,2,3,Reza,IT,4628.57,29.0,5091.427,Medium
+3,3,4,Mina,Finance,5200.0,31.0,5720.0,High
+4,4,5,Amir,HR,3800.0,26.5,4180.0,Low
+5,5,6,Neda,Finance,6100.0,28.0,6710.0,High
+6,6,7,Omid,IT,4500.0,26.0,4950.0,Medium
+7,7,7,Omid,IT,4500.0,26.0,4950.0,Medium
+8,8,8,Parisa,HR,4628.57,24.0,5091.427,Medium
